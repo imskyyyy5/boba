@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boba Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1 class="promotion">NHI HACKCLUB</h1>
+        <h1>Boba Quiz</h1>
+        <p>Think you know everything about boba? Let's find out!</p>
+    </header>
+
+    <main class="quiz-container">
+
+        <!-- Hidden buttons to switch between questions -->
+        <input type="radio" name="page" id="page1" checked>
+        <input type="radio" name="page" id="page2">
+        <input type="radio" name="page" id="page3">
+        <input type="radio" name="page" id="page4">
+        <input type="radio" name="page" id="page5">
+        <input type="radio" name="page" id="result">
+
+        <!-- First question -->
+        <section class="question q1">
+            <span class="number">Question 1 of 5</span>
+            <h2>Where did bubble tea first come from?</h2>
+
+            <div class="options">
+                <label><input type="radio" name="q1"> Japan</label>
+                <label><input type="radio" name="q1"> Taiwan</label>
+                <label><input type="radio" name="q1"> South Korea</label>
+                <label><input type="radio" name="q1"> Thailand</label>
+            </div>
+
+            <label for="page2" class="next">Next →</label>
+        </section>
+
+        <!-- Second question -->
+        <section class="question q2">
+            <span class="number">Question 2 of 5</span>
+            <h2>What are the chewy balls in boba made of?</h2>
+
+            <div class="options">
+                <label><input type="radio" name="q2"> Rice flour</label>
+                <label><input type="radio" name="q2"> Corn starch</label>
+                <label><input type="radio" name="q2"> Tapioca starch</label>
+                <label><input type="radio" name="q2"> Wheat flour</label>
+            </div>
+
+            <div class="navigation">
+                <label for="page1" class="previous">← Back</label>
+                <label for="page3" class="next">Next →</label>
+            </div>
+        </section>
+
+        <!-- Third question -->
+        <section class="question q3">
+            <span class="number">Question 3 of 5</span>
+            <h2>Which tea is usually used to make milk tea?</h2>
+
+            <div class="options">
+                <label><input type="radio" name="q3"> Black tea</label>
+                <label><input type="radio" name="q3"> Chamomile tea</label>
+                <label><input type="radio" name="q3"> Peppermint tea</label>
+                <label><input type="radio" name="q3"> Hibiscus tea</label>
+            </div>
+
+            <div class="navigation">
+                <label for="page2" class="previous">← Back</label>
+                <label for="page4" class="next">Next →</label>
+            </div>
+        </section>
+
+        <!-- Fourth question -->
+        <section class="question q4">
+            <span class="number">Question 4 of 5</span>
+            <h2>What's inside popping boba?</h2>
+
+            <div class="options">
+                <label><input type="radio" name="q4"> Chocolate</label>
+                <label><input type="radio" name="q4"> Fruit juice</label>
+                <label><input type="radio" name="q4"> Milk cream</label>
+                <label><input type="radio" name="q4"> Coffee powder</label>
+            </div>
+
+            <div class="navigation">
+                <label for="page3" class="previous">← Back</label>
+                <label for="page5" class="next">Next →</label>
+            </div>
+        </section>
+
+        <!-- Last question -->
+        <section class="question q5">
+            <span class="number">Question 5 of 5</span>
+            <h2>What gives brown sugar boba its sweet caramel-like taste?</h2>
+
+            <div class="options">
+                <label><input type="radio" name="q5"> Honey</label>
+                <label><input type="radio" name="q5"> Brown sugar</label>
+                <label><input type="radio" name="q5"> Vanilla extract</label>
+                <label><input type="radio" name="q5"> Maple syrup</label>
+            </div>
+
+            <div class="navigation">
+                <label for="page4" class="previous">← Back</label>
+                <label for="result" class="next">Finish Quiz →</label>
+            </div>
+        </section>
+
+        <!-- Quiz finished -->
+        <section class="question final-screen">
+            <h2>You're done! 🧋</h2>
+            <p>Thanks for taking the boba quiz!</p>
+            <p>Hope you had fun. Now go grab yourself a boba!</p>
+
+            <label for="page1" class="next">Try Again ↻</label>
+        </section>
+
+    </main>
+
+</body>
+</html>
